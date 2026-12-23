@@ -221,7 +221,7 @@ python scripts/dashboards/build_forward_predictor_html.py
 - **GitHub:** [@harvey254-del](https://github.com/harvey254-del)
 - **ResearchGate:** Harvey Ochieng - Quant Finance | NSE
 - **Upwork:** NSE Data Analysis & Strategy Development
-- **LinkedIn:** Harvey Ochieng - Financial Quant
+- **LinkedIn:** Harvey Ochieng
 
 ### Collaboration Opportunities
 
