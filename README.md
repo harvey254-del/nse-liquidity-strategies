@@ -3,15 +3,20 @@
 Quantitative Finance | Nairobi Stock Exchange | Algorithmic Trading | 2007–2026
 
 ---
-![NSE Overview](https://github.com/harvey254-del/nse-liquidity-strategies/blob/main/assets/nse-banner.svg?raw=true)
-
----
 
 ## 📊 Research Mission
 
 This repository publishes my complete research program on how **liquidity affects the applications of trading strategies** — particularly short selling, momentum, and mean-reversion — on the **Nairobi Stock Exchange (NSE)**.
 
-![Liquidity Impact Matrix](https://quickchart.io/chart?c={type:%20line,data:{datasets:[{label:%20'Selling%20Success',data:[67,31,12],fill:false,borderColor:%20'#00f2fe',backgroundColor:%20'#080b11'}]},options:{plugins:{legend:{display:true},title:{display:true,text:%20'Short%20Selling%20Success%20by%20Liquidity%20Regime'}},scales:{y:{suggestedMin:0,suggestedMax:70}}}})  
+<center>
+### Short Selling Success by Liquidity Regime
+```mermaid
+pie title Short Selling Success Rate by Liquidity Regime
+    "High Liquidity" : 67
+    "Medium Liquidity" : 31
+    "Low Liquidity" : 12
+```
+</center>
 
 **Data Coverage:** 2007–2026 (20 years of historical NSE data)  
 **Assets:** 12 major NSE listed companies + FX rates + T-Bill benchmarks  
@@ -82,8 +87,6 @@ nse-liquidity-strategies/
 ## 💻 Core Code Highlights
 
 ### Data Pipeline
-![Data Ingestion Pipeline](https://quickchart.io/chart?c={type:%20bar,data:{datasets:[{label:%20'Steps',data:[1,1,1],backgroundColor:['#00f2fe','#10b981','#f59e0b']}]},options:{plugins:{legend:{display:false},title:{display:true,text:%20'Data%20Pipeline%20-%203%20Steps'}},scales:{y:{suggestedMin:0,suggestedMax:2}}}})  
-
 - `download_and_extract_nse.py` — Downloads and extracts NSE historical data
 - `parse_nse_data.py` — Parses raw CSV data into structured formats
 - `build_unified_20yr_dataset.py` — Creates the 2007–2026 unified dataset (12 stocks + FX + rates)
@@ -107,7 +110,7 @@ nse-liquidity-strategies/
 
 ---
 
-## 📈 Dataset Details
+## 📊 Dataset Details
 
 **Unified 20-Year Dataset** (`data/unified_20yr/`):
 - 12 major NSE stocks: ABSA, BAMB, BAT, COOP, DTK, EABL, EQTY, KCB, KEGN, NCBA, SCBK, SCOM
@@ -184,7 +187,7 @@ python scripts/dashboards/build_forward_predictor_html.py
 
 ---
 
-## 📊 Research Findings (High-Level)
+## 📈 Research Findings (High-Level)
 
 ### Liquidity & Strategy Performance
 
