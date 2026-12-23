@@ -1,5 +1,5 @@
 # NSE Liquidity & Trading Strategies Research
-**Harvey Ochieng** | `ochiengharvey254@gmail.com`  
+**Harvey Ochieng**  
 Quantitative Finance | Nairobi Stock Exchange | Algorithmic Trading | 2007–2026
 
 ---
@@ -219,7 +219,6 @@ python scripts/dashboards/build_forward_predictor_html.py
 ## 📬 Contact & Collaboration
 
 - **GitHub:** [@harvey254-del](https://github.com/harvey254-del)
-- **Email:** ochiengharvey254@gmail.com
 - **ResearchGate:** Harvey Ochieng - Quant Finance | NSE
 - **Upwork:** NSE Data Analysis & Strategy Development
 - **LinkedIn:** Harvey Ochieng - Financial Quant
