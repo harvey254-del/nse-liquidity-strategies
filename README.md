@@ -237,7 +237,7 @@ python scripts/dashboards/build_forward_predictor_html.py
 
 This project is licensed under the **MIT License** - see the [LICENSE](license/MIT) file for details.
 
-> **Note:** Raw NSE market data is sourced from publicly available exchanges and Mendeley archives. Please verify licensing requirements for commercial use.
+> **Note:** Raw NSE market data is sourced from publicly available exchanges and Medeley archives. Please verify licensing requirements for commercial use.
 
 ---
 
