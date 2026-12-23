@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+.build/
+venv/
+env/
+.venv/
+_env/
+env.bak/
+venv.bak/
+
+# Data
+*.csv
+*.pkl
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.parquet
+
+# Dashboards/Outputs
+*.html
+*.json
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# Environment
+.env
+ secrets.py
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
